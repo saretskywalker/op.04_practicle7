@@ -40,8 +40,10 @@ else:
     match discount:
         case "STUDENT":
             price = cost * count - cost * count * 0.2
+            print("Скидка применена:")
         case "WINTER":
             price = cost * count - cost * count * 0.15
+            print("Скидка применена:")
         case _:
             price = cost * count
     match count:
